@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twin Lanterns — Spot the Difference</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <header id="topbar">
+    <div id="brand">
+      <span id="brand-mark" aria-hidden="true"></span>
+      <div>
+        <h1>Twin Lanterns</h1>
+        <p id="subtitle">spot the difference</p>
+      </div>
+    </div>
+    <div id="level-box">
+      <span id="level-label">Level 1 of 6</span>
+      <strong id="level-name">Harbor Dawn</strong>
+    </div>
+    <div id="remain-box" aria-live="polite">
+      <strong id="remain-count">5</strong>
+      <span id="remain-word">left to find</span>
+    </div>
+    <div id="stats">
+      <div class="stat"><span>Score</span><strong id="score">0</strong></div>
+      <div class="stat"><span>Combo</span><strong id="combo">×1</strong></div>
+      <div class="stat"><span>Hints</span><strong id="hints">3</strong></div>
+    </div>
+  </header>
+
+  <section id="timer-row">
+    <span id="clock">2:00</span>
+    <div id="timer-track"><div id="timer-fill"></div></div>
+    <div id="found-dots" aria-label="differences found"></div>
+    <span id="found-text">0 / 5 found</span>
+  </section>
+
+  <section id="board-wrap">
+    <canvas id="board" width="1264" height="486"></canvas>
+    <div id="overlay" hidden>
+      <div id="overlay-card">
+        <p id="overlay-kicker">Level complete</p>
+        <h2 id="overlay-title">Sharp eyes!</h2>
+        <div id="overlay-stars" aria-hidden="true"></div>
+        <p id="overlay-body"></p>
+        <button id="overlay-button" type="button">Next level</button>
+      </div>
+    </div>
+    <div id="toast" hidden></div>
+  </section>
+
+  <footer id="controls">
+    <p id="howto">Click a difference on <b>either</b> picture. Wrong clicks cost 5 seconds.</p>
+    <div id="buttons">
+      <button id="hint-btn" type="button">Hint <kbd>H</kbd></button>
+      <button id="pause-btn" type="button">Pause <kbd>P</kbd></button>
+      <button id="restart-btn" type="button">Restart <kbd>R</kbd></button>
+      <button id="sound-btn" type="button">Sound <kbd>M</kbd></button>
+    </div>
+    <p id="keys">Arrows / WASD move the twin cursor · <kbd>Enter</kbd> guess</p>
+  </footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

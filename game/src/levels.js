@@ -1,0 +1,98 @@
+// Level table: scene key, clock, and every difference as a click target
+// in scene coordinates (600 by 450) with the label shown when it is found.
+// Later levels pack more, smaller changes into busier pictures.
+
+export const LEVELS = [
+  {
+    key: 'harbor',
+    name: 'Harbor Dawn',
+    seconds: 120,
+    blurb: 'A quiet harbour at first light. Five things drifted between the twins.',
+    diffs: [
+      { id: 'bird', x: 150, y: 74, r: 36, label: 'An extra gull joined the sky' },
+      { id: 'band', x: 80, y: 233, r: 40, label: 'The lighthouse band changed colour' },
+      { id: 'flag', x: 432, y: 200, r: 36, label: 'The boat flag turned teal' },
+      { id: 'window', x: 553, y: 292, r: 36, label: 'A cottage window went dark' },
+      { id: 'buoy', x: 196, y: 392, r: 42, label: 'The buoy is wearing purple' },
+    ],
+  },
+  {
+    key: 'forest',
+    name: 'Forest Camp',
+    seconds: 115,
+    blurb: 'Dusk in the pines. Six changes hide around the campfire.',
+    diffs: [
+      { id: 'moon', x: 516, y: 68, r: 42, label: 'The crescent filled itself in' },
+      { id: 'owl', x: 428, y: 218, r: 42, label: 'The owl slipped away' },
+      { id: 'tent', x: 222, y: 355, r: 46, label: 'The tent stripe changed colour' },
+      { id: 'flame', x: 392, y: 380, r: 46, label: 'The campfire burns teal' },
+      { id: 'shroom', x: 88, y: 404, r: 38, label: 'One mushroom is missing' },
+      { id: 'sign', x: 531, y: 342, r: 44, label: 'The trail sign flipped direction' },
+    ],
+  },
+  {
+    key: 'market',
+    name: 'Night Market',
+    seconds: 110,
+    blurb: 'Lanterns, spice sacks and one very sneaky cat. Seven to find.',
+    diffs: [
+      { id: 'lantern', x: 150, y: 122, r: 46, label: 'The big lantern turned gold' },
+      { id: 'bulb', x: 396, y: 94, r: 36, label: 'One string bulb glows cyan' },
+      { id: 'sign', x: 114, y: 294, r: 42, label: 'The stall sign swapped star for moon' },
+      { id: 'steam', x: 326, y: 262, r: 38, label: 'A curl of steam vanished' },
+      { id: 'awning', x: 486, y: 230, r: 50, label: 'The jar stall awning turned teal' },
+      { id: 'jar', x: 477, y: 306, r: 40, label: 'The tall jar changed colour' },
+      { id: 'cat', x: 313, y: 362, r: 46, label: 'The market cat wandered off' },
+    ],
+  },
+  {
+    key: 'snow',
+    name: 'Snow Village',
+    seconds: 105,
+    blurb: 'Fresh snow, warm windows. Eight small changes in the cold.',
+    diffs: [
+      { id: 'smoke', x: 388, y: 126, r: 48, label: 'The chimney smoke stopped' },
+      { id: 'icicle', x: 388, y: 264, r: 32, label: 'One icicle shrank' },
+      { id: 'wreath', x: 384, y: 336, r: 36, label: 'The door wreath turned pink' },
+      { id: 'star', x: 128, y: 196, r: 38, label: 'The pine lost its star' },
+      { id: 'bauble', x: 142, y: 276, r: 34, label: 'A bauble changed colour' },
+      { id: 'hat', x: 500, y: 320, r: 38, label: 'The snowman lost his hat' },
+      { id: 'scarf', x: 505, y: 380, r: 42, label: 'His scarf turned teal' },
+      { id: 'sled', x: 222, y: 422, r: 50, label: 'The sled was taken away' },
+    ],
+  },
+  {
+    key: 'oasis',
+    name: 'Desert Oasis',
+    seconds: 100,
+    blurb: 'Sunset over still water. Eight changes, some of them tiny.',
+    diffs: [
+      { id: 'bird', x: 442, y: 104, r: 36, label: 'A third bird crossed the sunset' },
+      { id: 'flag', x: 480, y: 230, r: 36, label: 'The dune flag turned blue' },
+      { id: 'coconut', x: 156, y: 250, r: 40, label: 'Two coconuts dropped' },
+      { id: 'tent', x: 452, y: 330, r: 44, label: 'The tent stripe turned violet' },
+      { id: 'saddle', x: 170, y: 327, r: 42, label: 'The camel blanket changed colour' },
+      { id: 'flower', x: 284, y: 368, r: 42, label: 'The shore flowers turned blue' },
+      { id: 'ripple', x: 196, y: 398, r: 44, label: 'The ripples went still' },
+      { id: 'jar', x: 433, y: 386, r: 38, label: 'A clay jar is missing' },
+    ],
+  },
+  {
+    key: 'festival',
+    name: 'Lantern Festival',
+    seconds: 110,
+    blurb: 'The finale: ten changes among a hundred lights. Good luck.',
+    diffs: [
+      { id: 'firework', x: 392, y: 64, r: 48, label: 'A firework burst overhead' },
+      { id: 'lanternL', x: 92, y: 150, r: 48, label: 'The red lantern turned teal' },
+      { id: 'lanternR', x: 414, y: 96, r: 38, label: 'The violet lantern turned red' },
+      { id: 'sky', x: 238, y: 150, r: 36, label: 'A sky lantern floated away' },
+      { id: 'bulb', x: 120, y: 208, r: 34, label: 'One bulb on the string glows cyan' },
+      { id: 'banner', x: 103, y: 333, r: 42, label: 'The gate banner changed colour' },
+      { id: 'bannerDot', x: 497, y: 348, r: 32, label: 'A dot fell off the pink banner' },
+      { id: 'window', x: 288, y: 390, r: 32, label: 'A pagoda window went dark' },
+      { id: 'drum', x: 388, y: 400, r: 46, label: 'The drum skin turned gold' },
+      { id: 'fan', x: 300, y: 400, r: 42, label: 'The paper fan turned blue' },
+    ],
+  },
+];
